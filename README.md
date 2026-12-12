@@ -134,13 +134,13 @@ Add your Power BI dashboard screenshot here:
 ## 📁 Project Structure
 
 ```text
-Customer-Shopping-Behavior-Analysis/
+Customer-Shopping-Analysis/
 │
 ├── data/
 │   └── customer_shopping_behavior.csv
 │
 ├── notebooks/
-│   └── Analysis.ipynb
+│   └── customer_shopping_analysis.ipynb
 │
 ├── sql/
 │   └── customer_behavior_analysis.sql
