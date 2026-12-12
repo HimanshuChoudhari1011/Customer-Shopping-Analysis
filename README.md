@@ -127,7 +127,7 @@ Based on the analysis, the following recommendations were identified:
 
 ## 📈 Dashboard Preview
 
-![Customer Behavior Dashboard](images/dashboard.png)
+![Customer Behavior Dashboard](images/Dashboard.PNG)
 
 ## 📁 Project Structure
 
