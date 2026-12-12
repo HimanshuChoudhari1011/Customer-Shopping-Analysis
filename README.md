@@ -127,9 +127,7 @@ Based on the analysis, the following recommendations were identified:
 
 ## 📈 Dashboard Preview
 
-Add your Power BI dashboard screenshot here:
-
-`![Customer Behavior Dashboard](images/dashboard.png)`
+![Customer Behavior Dashboard](images/dashboard.png)
 
 ## 📁 Project Structure
 
@@ -166,7 +164,7 @@ Customer-Shopping-Analysis/
 
 ## 👨‍💻 Author
 
-**Himanshu Chaudhari**
+**Himanshu Choudhari**
 
 GitHub: [HimanshuChoudhari1011](https://github.com/HimanshuChoudhari1011)
 
